@@ -1,0 +1,107 @@
+{
+  "agency": "Delhi Transport Corporation (DTC)",
+  "fare_rules": {
+    "currency": "INR",
+    "non_ac": [
+      { "max_km": 4, "fare": 5 },
+      { "max_km": 10, "fare": 10 },
+      { "max_km": 999, "fare": 15 }
+    ],
+    "ac": [
+      { "max_km": 4, "fare": 10 },
+      { "max_km": 8, "fare": 15 },
+      { "max_km": 12, "fare": 20 },
+      { "max_km": 999, "fare": 25 }
+    ],
+    "women_fare": 0,
+    "women_ticket_name": "Pink Pass (Guaranteed Free)",
+    "source": "Delhi Government Transport Department Gazetted Notification",
+    "provenance": "Verified data"
+  },
+  "routes": [
+    {
+      "route_number": "534",
+      "name": "534 - Anand Vihar ISBT to Mehrauli Terminal",
+      "type": "AC & Non-AC",
+      "frequency_mins": 10,
+      "stops": [
+        { "id": "dtc_av_isbt", "name": "Anand Vihar ISBT", "lat": 28.6502, "lon": 77.3162 },
+        { "id": "dtc_shakarpur", "name": "Shakarpur", "lat": 28.6292, "lon": 77.2842 },
+        { "id": "dtc_laxmi_nagar", "name": "Laxmi Nagar Metro", "lat": 28.6308, "lon": 77.2775 },
+        { "id": "dtc_sarai_kale_khan", "name": "Sarai Kale Khan ISBT", "lat": 28.5892, "lon": 77.2555 },
+        { "id": "dtc_ashram", "name": "Ashram Chowk", "lat": 28.5715, "lon": 77.2605 },
+        { "id": "dtc_lajpat_nagar", "name": "Lajpat Nagar Ring Road", "lat": 28.5701, "lon": 77.2378 },
+        { "id": "dtc_moolchand", "name": "Moolchand Hospital", "lat": 28.5645, "lon": 77.2342 },
+        { "id": "dtc_andrews_ganj", "name": "Andrews Ganj", "lat": 28.5662, "lon": 77.2285 },
+        { "id": "dtc_south_ext", "name": "South Extension", "lat": 28.5712, "lon": 77.2215 },
+        { "id": "dtc_aiims", "name": "AIIMS Metro / Safdarjung Hospital", "lat": 28.5684, "lon": 77.2078 },
+        { "id": "dtc_green_park", "name": "Green Park Market", "lat": 28.5587, "lon": 77.2062 },
+        { "id": "dtc_hauz_khas", "name": "Hauz Khas (Kalu Sarai)", "lat": 28.5432, "lon": 77.2065 },
+        { "id": "dtc_iit_gate", "name": "IIT Gate", "lat": 28.5475, "lon": 77.1972 },
+        { "id": "dtc_adchini", "name": "Adchini Village", "lat": 28.5322, "lon": 77.1915 },
+        { "id": "dtc_qutab_minar", "name": "Qutub Minar Crossing", "lat": 28.5204, "lon": 77.1866 },
+        { "id": "dtc_mehrauli", "name": "Mehrauli Terminal", "lat": 28.5142, "lon": 77.1802 }
+      ]
+    },
+    {
+      "route_number": "502",
+      "name": "502 - Mehrauli to Old Delhi Railway Station",
+      "type": "Non-AC / AC",
+      "frequency_mins": 12,
+      "stops": [
+        { "id": "dtc_mehrauli", "name": "Mehrauli Terminal", "lat": 28.5142, "lon": 77.1802 },
+        { "id": "dtc_saket", "name": "Saket Crossing", "lat": 28.5204, "lon": 77.2016 },
+        { "id": "dtc_malviya_nagar", "name": "Malviya Nagar Corner", "lat": 28.5284, "lon": 77.2067 },
+        { "id": "dtc_hauz_khas", "name": "Hauz Khas", "lat": 28.5432, "lon": 77.2065 },
+        { "id": "dtc_green_park", "name": "Green Park", "lat": 28.5587, "lon": 77.2062 },
+        { "id": "dtc_aiims", "name": "AIIMS", "lat": 28.5684, "lon": 77.2078 },
+        { "id": "dtc_ina", "name": "Dilli Haat INA", "lat": 28.5746, "lon": 77.2096 },
+        { "id": "dtc_safdarjung_airport", "name": "Safdarjung Airport", "lat": 28.5878, "lon": 77.2125 },
+        { "id": "dtc_udyog_bhawan", "name": "Udyog Bhawan", "lat": 28.6115, "lon": 77.2124 },
+        { "id": "dtc_central_sec", "name": "Central Secretariat", "lat": 28.6148, "lon": 77.2119 },
+        { "id": "dtc_patel_chowk", "name": "Patel Chowk", "lat": 28.6231, "lon": 77.2138 },
+        { "id": "dtc_cp", "name": "Connaught Place (Regal / Shivaji Stadium)", "lat": 28.6328, "lon": 77.2195 },
+        { "id": "dtc_delhi_gate", "name": "Delhi Gate", "lat": 28.6403, "lon": 77.2405 },
+        { "id": "dtc_red_fort", "name": "Red Fort / Chandni Chowk", "lat": 28.6568, "lon": 77.2389 },
+        { "id": "dtc_old_delhi_rs", "name": "Old Delhi Railway Station", "lat": 28.6622, "lon": 77.2312 }
+      ]
+    },
+    {
+      "route_number": "615",
+      "name": "615 - Poorvanchal Hostel (JNU) to Minto Road Terminal",
+      "type": "AC / Non-AC",
+      "frequency_mins": 15,
+      "stops": [
+        { "id": "dtc_jnu", "name": "JNU Poorvanchal Hostel", "lat": 28.5385, "lon": 77.1685 },
+        { "id": "dtc_ber_sarai", "name": "Ber Sarai", "lat": 28.5462, "lon": 77.1812 },
+        { "id": "dtc_iit_gate", "name": "IIT Gate", "lat": 28.5475, "lon": 77.1972 },
+        { "id": "dtc_safdarjung_enclave", "name": "Safdarjung Enclave", "lat": 28.5612, "lon": 77.1995 },
+        { "id": "dtc_aiims", "name": "AIIMS Ansari Nagar", "lat": 28.5684, "lon": 77.2078 },
+        { "id": "dtc_kidwai_nagar", "name": "Kidwai Nagar", "lat": 28.5762, "lon": 77.2115 },
+        { "id": "dtc_claridges", "name": "Claridges Hotel / Aurangzeb Road", "lat": 28.6012, "lon": 77.2145 },
+        { "id": "dtc_udyog_bhawan", "name": "Udyog Bhawan Metro", "lat": 28.6115, "lon": 77.2124 },
+        { "id": "dtc_cp_regal", "name": "Connaught Place Regal Cinema", "lat": 28.6305, "lon": 77.2165 },
+        { "id": "dtc_shivaji_stadium", "name": "Shivaji Stadium Terminal", "lat": 28.6312, "lon": 77.2142 },
+        { "id": "dtc_minto_road", "name": "Minto Road Terminal", "lat": 28.6385, "lon": 77.2245 }
+      ]
+    },
+    {
+      "route_number": "764",
+      "name": "764 - Najafgarh to Nehru Place Terminal",
+      "type": "AC / Non-AC",
+      "frequency_mins": 12,
+      "stops": [
+        { "id": "dtc_najafgarh", "name": "Najafgarh Terminal", "lat": 28.6122, "lon": 76.9852 },
+        { "id": "dtc_dwarka_mor", "name": "Dwarka Mor", "lat": 28.6192, "lon": 77.0328 },
+        { "id": "dtc_janakpuri", "name": "Janakpuri District Centre", "lat": 28.6294, "lon": 77.0778 },
+        { "id": "dtc_delhi_cantt", "name": "Delhi Cantt", "lat": 28.5992, "lon": 77.1352 },
+        { "id": "dtc_dhaula_kuan", "name": "Dhaula Kuan", "lat": 28.5912, "lon": 77.1615 },
+        { "id": "dtc_moti_bagh", "name": "Moti Bagh", "lat": 28.5812, "lon": 77.1772 },
+        { "id": "dtc_aiims", "name": "AIIMS", "lat": 28.5684, "lon": 77.2078 },
+        { "id": "dtc_south_ext", "name": "South Extension", "lat": 28.5712, "lon": 77.2215 },
+        { "id": "dtc_lajpat_nagar", "name": "Lajpat Nagar", "lat": 28.5701, "lon": 77.2378 },
+        { "id": "dtc_nehru_place", "name": "Nehru Place Terminal", "lat": 28.5492, "lon": 77.2518 }
+      ]
+    }
+  ]
+}

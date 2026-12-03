@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sahi_safar_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - LLM_PROVIDER=${LLM_PROVIDER:-google}
+      - GEMMA_MODEL=${GEMMA_MODEL:-gemma-4-31b-it}
+      - GEMMA_FALLBACK_MODEL=${GEMMA_FALLBACK_MODEL:-gemma-4-26b-a4b-it}
+      - ENVIRONMENT=production
+    volumes:
+      - ./backend/data:/app/backend/data
+    restart: unless-stopped

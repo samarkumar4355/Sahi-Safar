@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #FFFBF2;
+  --primary-sunshine: #FFC93C;
+  --accent-coral: #FF6B6B;
+  --success-mint: #2EC4B6;
+  --info-skyblue: #4CC9F0;
+  --ai-lilac: #B388FF;
+  --highlight-peach: #FFB997;
+  --text-navy: #1F2A44;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-cream);
+  color: var(--text-navy);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+}
+
+/* Custom joyful scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF5E1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFC93C;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFAE19;
+}
+
+/* Pulsing voice orb animation */
+@keyframes orb-pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 201, 60, 0.7);
+  }
+  70% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 24px rgba(255, 201, 60, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 201, 60, 0);
+  }
+}
+
+.animate-orb-pulse {
+  animation: orb-pulse 2s infinite ease-in-out;
+}
+
+/* Laser scanner beam animation for vision camera */
+@keyframes laser-sweep {
+  0% {
+    top: 0%;
+    opacity: 0.8;
+  }
+  50% {
+    top: 96%;
+    opacity: 1;
+  }
+  100% {
+    top: 0%;
+    opacity: 0.8;
+  }
+}
+
+.animate-laser {
+  animation: laser-sweep 2.2s infinite ease-in-out;
+}
